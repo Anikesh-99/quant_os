@@ -1,0 +1,8 @@
+venv/
+uploads/
+.claude/
+package-lock.json
+.next/
+node_modules/
+__pycache__/
+.env
